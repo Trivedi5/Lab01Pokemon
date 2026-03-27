@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokemon Search</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1>⚡ Pokemon Search</h1>
+    </header>
+
+    <main class="app-main">
+      <div class="tabs">
+        <button id="searchTabBtn" class="tab-btn active">🔍 Search</button>
+        <button id="randomTabBtn" class="tab-btn">🎲 Random</button>
+      </div>
+
+      <section id="searchTab" class="tab-content active">
+        <div class="search-box">
+          <input
+            type="text"
+            id="pokemonInput"
+            placeholder="Search by name or ID (ex: pikachu, 25)"
+          />
+          <button id="searchBtn">Search</button>
+        </div>
+        <p class="hint">Try: Pikachu, Charizard, 1-898</p>
+      </section>
+
+      <section id="randomTab" class="tab-content">
+        <div class="random-box">
+          <button id="randomBtn">Get Random Pokemon</button>
+        </div>
+      </section>
+
+      <p id="loadingMessage" class="message loading hidden">Loading...</p>
+      <p id="errorMessage" class="message error hidden"></p>
+
+      <section id="pokemonCardContainer"></section>
+    </main>
+
+    <footer class="app-footer">
+      <p>Made for Lab 02</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
